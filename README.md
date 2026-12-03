@@ -51,3 +51,23 @@ Through this project, I practised:
 ## Author
 
 Created as part of my web development internship learning project.
+
+## Application Screenshots
+
+### Homepage1
+![Homepage](screenshots/01-webpage1.png)
+
+### Homepage2
+![Homepage2](screenshots/02-webpage2.png)
+
+### Edit Note
+![Edit](screenshots/03-edit.png)
+
+### Search Notes
+![Search](screenshots/04-search.png)
+
+### Mobile Responsive View
+![Mobile](screenshots/05-mobile.png)
+
+### Tablet Responsive View
+![Tablet](screenshots/06-tablet.png)
